@@ -1,6 +1,5 @@
 # Ecommerce-Sales-Analysis--SQL-Power-BI
 E-Commerce Sales Analysis project using MySQL and Power BI.
-# E-Commerce Sales Dashboard using SQL and Power BI
 
 ## Project Overview
 This project focuses on analyzing e-commerce sales data using MySQL and Microsoft Power BI to understand sales performance, customer activity, payment methods, and order status.
